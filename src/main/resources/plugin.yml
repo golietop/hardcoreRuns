@@ -1,0 +1,17 @@
+name: HardcoreRuns
+version: 1.3
+main: com.hardcore.HardcoreRuns
+api-version: 1.21
+permissions:
+  hardcoreruns.admin:
+    description: Admin control
+    default: op
+commands:
+  hctoggle:
+    description: Toggles between Linked Death and Elimination mode.
+    permission: hardcoreruns.admin
+  hcui:
+    description: Toggles the Scoreboard and Timer for yourself.
+  hcreset:
+    description: Resets the Run Counter to 0.
+    permission: hardcoreruns.admin
